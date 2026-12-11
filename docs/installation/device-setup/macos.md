@@ -14,7 +14,7 @@ nav_order: 2
 
 ### How To
 
-1. Download latest Exeggute kernel extension and [install] it
+1. Download latest Exeggcute kernel extension and [install] it
 2. Download latest Exeggcute binaries for macOS
 3. Place your Exeggcute [configuration] file in the same directory
 4. Download latest supported [Pokémon GO decrypted IPA], rename it to zip and extract it
@@ -29,7 +29,7 @@ nav_order: 2
 3. Disable System Integrity Protection: `csrutil disable`
 4. Reboot your device normally
 5. Disable codesign enforcement: `sudo nvram boot-args="cs_enforcement_disable=1 amfi_get_out_of_my_way=1"`
-6. Install Exeggute's kernel extension: `sudo cp -r <Exeggcute.kext> /Library/Extensions/`
+6. Install Exeggcute's kernel extension: `sudo cp -r <Exeggcute.kext> /Library/Extensions/`
 7. Open `System Preferences` and allow Exeggcute's kernel extension
 8. Reboot your machine again when prompted to do so
 9. Finally, load kernel extension: `sudo kextload /Library/Extensions/Exeggcute.kext`
