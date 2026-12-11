@@ -12,6 +12,20 @@ nav_order: 2
 
 ----
 
+### Before You Start
+
+Once its security is lowered, the Mac is best kept as a machine for mapping only, with nothing personal on it.  A few steps before the kernel extension steps save trouble later:
+
+1. Sign out of your Apple ID in `System Settings`, which also turns off Find My.  If you'd rather start clean, `System Settings > General > Transfer or Reset > Erase All Content and Settings` signs out along the way.  An erased Mac that still has Find My on stays locked to that Apple ID until someone signs in with it.
+2. Set the Mac up with one local admin user and no Apple ID.
+3. Leave FileVault off if the Mac should come back by itself after a restart or a power cut.  With FileVault on, every restart stops at the unlock screen until someone types the password.
+4. Turn off automatic macOS updates in `System Settings > General > Software Update`, under the info button next to Automatic Updates.  Leave "Install Security Responses and system files" on.  This keeps a new major macOS from arriving before Exeggcute supports it.
+5. Turn on Remote Login in `System Settings > General > Sharing` if the Mac will run without a screen.
+6. Keep the Mac awake and have it start up again after a power cut: `sudo pmset -a sleep 0 autorestart 1`
+7. Optionally, turn off Spotlight indexing to save memory and disk activity: `sudo mdutil -a -i off`
+
+----
+
 ### How To
 
 1. Download latest Exeggute kernel extension and [install] it
