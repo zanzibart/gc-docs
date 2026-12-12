@@ -14,11 +14,31 @@ nav_order: 2
 
 ### How To
 
-1. Download latest Exeggcute kernel extension and [install] it
-2. Download latest Exeggcute binaries for macOS
+You need a paid API key first: see [Getting Your API Key] below.
+
+1. Download latest Exeggcute kernel extension and [install] it.  **Needed for the docs: a link to where it's downloaded.**
+2. Download latest Exeggcute binaries for macOS.  **Needed for the docs: a link to where they're downloaded.**
 3. Place your Exeggcute [configuration] file in the same directory
-4. Download latest supported [Pokémon GO decrypted IPA], rename it to zip and extract it
+4. Download latest supported [Pokémon GO decrypted IPA], rename it to zip and extract it.  **Needed for the docs: the store now asks you to sign in before it lists anything.  Where does a user get an account there, and where is the supported game version posted?**
 5. Launch Exeggcute: `<exeggcute> <extracted_pogo_ipa>/Payload/PokmonGO.app`
+
+----
+
+### Getting Your API Key
+
+One API key covers every platform (see [Mapping Tiers] for the prices).  These steps come from the `#faq` channel of the Exeggcute Discord, as of December 2026:
+
+1. Join the Exeggcute Discord (Exeggcute on Discord, in this site's menu) and DM jorg to enroll.  He creates your key by hand and opens the members' channels.  New users start at 5 workers or more.  There are no free trial keys: you buy the 10-worker subscription, and jorg refunds it if Exeggcute doesn't meet your expectations.
+2. DM the bot Hannah Montana `!auth key info`.  Its answer shows your key, its worker count and when it expires.  Before you pay, a new key shows Workers 0 / 0 and Expiration "Expired".  That is normal for a key with no subscription yet.
+3. Click the key in the bot's answer.  It opens your subscription page on gocheats.club, where you pay through Stripe.  Once paid, the page shows the subscription as Active with the date it runs to, and its `Manage billing` button opens Stripe's billing portal.  The `#faq` says that is also where you change the worker count later, prorated.
+4. Put the key in your [configuration] file as `api_key`.
+
+`!auth keys reset` frees the device slots your key has used.  When a subscription lapses, the bot takes away the members' channels after a few days' grace, and you DM jorg to get them back, even after you renew.
+
+{: .highlight-title }
+> Keep your key private
+>
+> The bot's answer shows your whole key, and the subscription page's address ends with it.  Anyone with either one can use your key or open your billing, so keep them out of any screenshot you share when asking for help.
 
 ----
 
@@ -70,5 +90,7 @@ pm2 start "<exeggcute> --instance=2 --workers=50 <extracted_pogo_ipa>/Payload/Po
 {% endhighlight %}
 
 [install]: #how-to-kernel-extension
+[Getting Your API Key]: #getting-your-api-key
+[Mapping Tiers]: {% link docs/installation/mapping-tiers.md %}
 [configuration]: {% link docs/installation/device-setup/configuration.md %}
 [Pokémon GO decrypted IPA]: https://armconverter.com/decryptedappstore/us/pokemon%20go
