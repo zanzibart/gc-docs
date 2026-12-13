@@ -28,7 +28,7 @@ You need a paid API key first: see [Getting Your API Key] below.
 
 One API key covers every platform (see [Mapping Tiers] for the prices).  These steps come from the `#faq` channel of the Exeggcute Discord, as of December 2026:
 
-1. Join the Exeggcute Discord (Exeggcute on Discord, in this site's menu) and DM jorg to enroll.  He creates your key by hand and opens the members' channels.  New users start at 5 workers or more.  There are no free trial keys: you buy the 10-worker subscription, and jorg refunds it if Exeggcute doesn't meet your expectations.
+1. Join the Exeggcute Discord with Exeggcute on Discord, in this site's menu (the server is named 404NameNotFound), and DM jorg to enroll.  He creates your key by hand and opens the members' channels.  New users start at 5 workers or more.  There are no free trial keys: you buy the 10-worker subscription, and jorg refunds it if Exeggcute doesn't meet your expectations.
 2. DM the bot Hannah Montana `!auth key info`.  Its answer shows your key, its worker count and when it expires.  Before you pay, a new key shows Workers 0 / 0 and Expiration "Expired".  That is normal for a key with no subscription yet.
 3. Click the key in the bot's answer.  It opens your subscription page on gocheats.club, where you pay through Stripe.  Once paid, the page shows the subscription as Active with the date it runs to, and its `Manage billing` button opens Stripe's billing portal.  The `#faq` says that is also where you change the worker count later, prorated.
 4. Put the key in your [configuration] file as `api_key`.
